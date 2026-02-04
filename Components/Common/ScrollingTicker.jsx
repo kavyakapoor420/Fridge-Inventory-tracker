@@ -23,7 +23,7 @@ const ScrollingTicker = () => {
         animate={{ x: [0, -1500] }}
         transition={{
           repeat: Infinity,
-          duration: 30, // Increased duration for a smoother, readable scroll
+          duration: 10, // Increased duration for a smoother, readable scroll
           ease: "linear",
         }}
       >

@@ -3,6 +3,7 @@
 
 'use client'
 
+
 const HeroSection = () => {
   return (
     <section className="relative min-h-[90vh] flex items-center bg-paper overflow-hidden">
@@ -19,6 +20,7 @@ const HeroSection = () => {
             <span className="inline-block mt-20 mb-3 px-4 py-2 text-sm font-semibold border-2 border-black bg-tag rotate-[-1deg]">
              RecipeDB × FlavorDB Powered
             </span>
+             \
 
             {/* Heading - Reference: Food Wastage Problem [cite: 3, 4] */}
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display leading-tight text-black mb-6">

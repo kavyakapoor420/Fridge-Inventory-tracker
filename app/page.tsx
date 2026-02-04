@@ -5,6 +5,7 @@ import InventoryTracker from '@/app/inventory-tracking/page'
 import HeroShowcase from '@/Components/HeroShowcase'
 import ScrollingTicker from '@/Components/Common/ScrollingTicker'
 import Dashboard223 from '@/Components/Dashboard22/Dashboard223'
+import {MacbookScrollDemo} from '@/Components/Common/MacbookScroll'
 
 export default function Home() {
   return (
@@ -14,8 +15,10 @@ export default function Home() {
       <HeroSection/>
       <ScrollingTicker/>
       <PrototypeMockupSection/>
+      <MacbookScrollDemo/>
       <HowItWorksSection/>
        <HeroShowcase/>
+       
       {/*
       <InventoryTracker/> */}
      {/* <Dashboard223/> */}

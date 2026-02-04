@@ -229,6 +229,9 @@ const Header = () => {
               <Link href="/inventory-tracking" className="text-xl font-medium text-black hover:text-green-700 transition-colors">
                 Inventory Tracking
               </Link>
+              <Link href="/aiChat" className="text-xl font-medium text-black hover:text-green-700 transition-colors">
+                Ai-Chat
+              </Link>
             </nav>
 
             {/* Action Buttons */}
